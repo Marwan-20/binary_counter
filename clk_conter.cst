@@ -1,0 +1,12 @@
+// CLK 
+IO_LOC "sys_clk" 52;
+IO_PORT "sys_clk" IO_TYPE=LVCMOS33;
+
+// LEDs
+IO_LOC "led[0]"   10; 
+IO_LOC "led[1]"   11;
+IO_LOC "led[2]"   13;
+IO_LOC "led[3]"   14;
+
+// Button
+IO_LOC "btn"  3;  //  S1 for rest
